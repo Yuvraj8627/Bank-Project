@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS bank_db;
+
+USE bank_db;
+
+CREATE TABLE IF NOT EXISTS account (
+    account_number BIGINT PRIMARY KEY,
+    holder_name VARCHAR(100) NOT NULL,
+    bank_name VARCHAR(100) NOT NULL,
+    balance DOUBLE NOT NULL
+);
